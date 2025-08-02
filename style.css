@@ -1,0 +1,276 @@
+body{
+    margin: 0;
+}
+*{
+    box-sizing: border-box;
+}
+header{
+    width: 1255px;
+    height: 580px;
+    background-image: url(bg-header-desktop.png);
+    background-repeat: no-repeat;
+}
+header h1{
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 45px;
+    color: hsl(210, 10%, 33%);
+    text-align: center;
+    position: relative;
+    left: 23px;
+    top: 128px;
+}
+header img{
+    position: relative;
+    left: 588px;
+    top: 119px;
+}
+header p{
+    position: relative;
+    left: 318px;
+    top: 120px;
+    width: 718px;
+    font-size: 20px;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    text-align-last: center;
+    color: hsl(201, 11%, 66%);
+}
+header .b1{
+    position: relative;
+    left: 425px;
+    top: 166px;
+    width: 200px;
+    height: 56px;
+    background-color: hsl(171, 66%, 44%);
+    border: hwb(171 15% 27%);
+    border-radius: 40px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+header .b1 :hover{
+    transition: 0.5s;
+    box-shadow: hsl(171, 66%, 44%) 0px 15px 25px, rgb(38, 186, 164) 0px 5px 10px;
+}
+header .b2{
+    position: relative;
+    left: 455px;
+    top: 166px;
+    width: 200px;
+    height: 56px;
+    background-color: hsl(233, 100%, 69%);
+    border: solid hsl(233, 100%, 69%);
+    border-radius: 40px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+h2{
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 38px;
+    color: hsl(210, 10%, 33%);
+    text-align: center;
+    position: relative;
+    left: 23px;
+    margin-top: 130px;
+}
+p{
+    width: 660px;
+    font-size: 17px;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align-last: center;
+    color: hsl(201, 11%, 66%);
+    line-height: 30px;
+    position: relative;
+    left: 337px;
+    top: -6px;
+}
+.p1{
+    margin-top: 60px;
+    margin-bottom: 20px;
+    display: flex;
+}
+.p1 img{
+    width: 720px;
+}
+.p2 h3{
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+    color: hsl(210, 10%, 33%);
+    margin-left: 40%;
+    margin-bottom: 10px;
+}
+.p2 span{
+    display: inline-block;
+    margin-left: 40%;
+    margin-bottom: 30px;
+    width: 300px;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: hsl(201, 11%, 66%);
+}
+.device{
+    margin-left: 14%;
+    margin-top: 7%;
+}
+.h2{
+    position: relative;
+    top: -75px;
+    left: 7px;
+}
+.h2a{
+    position: relative;
+    left: 289px;
+    top: -98px;
+}
+.p3{
+    display: flex;
+    justify-content: center;
+
+
+}
+.p3a,.p3b,.p3c{
+    width: 370px;
+    height: 237px;
+}
+#p3i{
+    position: relative;
+    left: 157px;
+}
+#p3h{
+    text-align: center;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+    color: hsl(210, 10%, 33%);
+}
+#p3p{
+    display: block;
+    width: 340px;
+    font-size: 17px;
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align-last: center;
+    text-align: center;
+    color: hsl(201, 11%, 66%);
+    line-height: 30px;
+    position: relative;
+    left: 21px;
+}
+.p4{
+    margin-top: 130px;
+    margin-bottom: 120px;
+}
+.goo{
+    margin-left: 10%;
+}
+.ibm{
+    margin-left: 8%;
+}
+.b1a{
+    position: relative;
+    left: 425px;
+    top: 38px;
+    width: 200px;
+    height: 56px;
+    background-color: hsl(171, 66%, 44%);
+    border: hwb(171 15% 27%);
+    border-radius: 40px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.b2a{
+    position: relative;
+    left: 455px;
+    top: 38px;
+    width: 200px;
+    height: 56px;
+    background-color: hsl(233, 100%, 69%);
+    border: solid hsl(233, 100%, 69%);
+    border-radius: 40px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+footer{
+    height: 180px;
+    background-color: rgb(245, 246, 248);
+    margin-top: 175px;
+}
+.fimage{
+    width: 40px;
+    position: relative;
+    left: 101px;
+    top: 71px;
+}
+footer h4{
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+}
+.fh{
+    display: flex;
+}
+.social-icons{
+    display: flex;
+    justify-content: end;
+    position: relative;
+    top: -23px;
+    left: 910px;
+    width: 240px;
+}
+#soc{
+    margin-left: 30px;
+}
+#fha{
+    position: relative;
+    left: 255px;
+    top: -9px;
+}
+#fhb{
+    position: relative;
+    left: 210px;
+    top: 37px;
+}
+#fhc{
+    position: relative;
+    top: -11px;
+    left: 275px;
+}
+#fhd{
+    position: relative;
+    left: 155px;
+    top: 36px;
+}
+#fhe{
+    position: relative;
+    left: 271px;
+    top: -9px;  
+}
+a{
+    color: hsl(210, 10%, 33%);
+    text-decoration: none;
+}
+.attribution{
+    position: relative;
+    left: 125px;
+    align-content: end;
+}
+button{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
